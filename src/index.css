@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sb-main: #003e32;
+  --color-sb-secondary: #1a2c56;
+  --color-sb-point: #f8f9fa;
+  --color-sb-main-light: rgba(0, 62, 50, 0.1);
+  --font-sans: "Inter", "Pretendard", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Common UI Patterns based on Style Keywords */
+  .sb-card {
+    @apply bg-white rounded-2xl border border-gray-100 shadow-sm transition-all duration-300 hover:shadow-md;
+  }
+
+  .sb-button {
+    @apply inline-flex items-center justify-center rounded-2xl px-6 py-3 font-medium transition-all duration-300 active:scale-95 cursor-pointer;
+  }
+
+  .sb-button-primary {
+    @apply bg-sb-main text-white hover:opacity-90;
+  }
+
+  .sb-button-secondary {
+    @apply bg-sb-secondary text-white hover:opacity-90;
+  }
+
+  .sb-badge {
+    @apply inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest bg-sb-main-light text-sb-main;
+  }
+
+  .sb-category {
+    @apply text-sm font-bold uppercase tracking-widest text-sb-secondary;
+  }
+}
